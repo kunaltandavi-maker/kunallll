@@ -21,7 +21,7 @@ html,body{
 .k{
     height: 100%;
     width: 100%;
-    background-color: pink;
+    background-color: rgb(226, 145, 158);
     gap: 2rem;
     border-radius: 2rem;
     justify-content: center;
