@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color:black;
+    color: white;
+}
+.kunal{
+    height: 400px;
+    width: 800px;
+
+    display: flex;
+    gap: 2rem;
+    align-self: center;
+    justify-content: center;
+}
+.k{
+    height: 100%;
+    width: 100%;
+    background-color: pink;
+    gap: 2rem;
+    border-radius: 2rem;
+    justify-content: center;
+    align-items: center;
+}
